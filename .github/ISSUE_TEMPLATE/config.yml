@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Try FolioMark Online (Free, Zero Uploads)
+    url: https://getfoliomark.com/
+    about: Open the 4 local browser tools (Word, Excel, Mind Map, AI Text Cleaner)
+  - name: Chrome Web Store Extension
+    url: https://chromewebstore.google.com/detail/foliomark/pnceclifmdhmhjlgcmjbdmndedncdcdl
+    about: Install the MV3 browser extension for Google NotebookLM & Gemini Notebook
+  - name: Direct Email Support (Billing / License Keys)
+    url: mailto:support@getfoliomark.com
+    about: For private Pro key or refund inquiries (please do not post license keys in public issues)

@@ -1,0 +1,37 @@
+name: Conversion / Export Bug Report
+description: Report a broken LaTeX formula, Word .docx layout issue, Excel table parsing bug, or mind map glitch.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Which FolioMark tool?
+      options:
+        - AI to Word Converter (/convert/)
+        - AI Table Studio (/tables/)
+        - Mind Map Studio (/mindmap/)
+        - AI Text Cleaner (/clean/)
+        - Chrome / Edge Extension (NotebookLM / Gemini)
+    validations:
+      required: true
+  - type: input
+    id: software
+    attributes:
+      label: Target office app / browser
+      placeholder: "e.g. Microsoft Word 365 (Windows), Excel macOS, WPS Office, Chrome 131"
+  - type: textarea
+    id: input_snippet
+    attributes:
+      label: Minimal Markdown / LaTeX / Table input that reproduces the issue
+      description: Please remove any private data before pasting.
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. actual output
+      placeholder: Describe what happened and what you expected to see.
+    validations:
+      required: true

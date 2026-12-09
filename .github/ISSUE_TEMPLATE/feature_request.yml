@@ -1,0 +1,17 @@
+name: Feature or Format Request
+description: Suggest a new export format, theme, language improvement, or AI platform integration.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What workflow problem are you trying to solve?
+      placeholder: "e.g. Exporting nested LaTeX align environments to Word, or preserving custom Excel date formats..."
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Example input or desired output (optional)
+      render: markdown
