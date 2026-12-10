@@ -10,9 +10,9 @@
   - **AI Text Cleaner**: German paired low quotes (`„`/`‚`), Japanese double em-dash (`——`), and 7-language AI sign-off stripping.
   - **Mind Map Studio**: Latin-extended atomic word wrapping (`äöüßñáéíóú`), German closing quote spacing preservation, and script-aware native CJK font stacks.
 
-## 2026-12-09 — Extension `v2.1.1` Submitted (Chrome Web Store & Microsoft Edge Add-ons)
-- Submitted `v2.1.1` package to Chrome Web Store (pending review; `v2.1.0` currently live) and Microsoft Edge Add-ons (initial review).
-- Synced multilingual engine fixes internally for upcoming `v2.1.2` once `v2.1.1` clears store review.
+## 2026-12-09 — Extension `v2.1.1` Live on Chrome Web Store & Submitted to Microsoft Edge Add-ons
+- **`v2.1.1` approved and live** on Chrome Web Store (207.59 KiB MV3); initial `v2.1.1` package under review on Microsoft Edge Add-ons.
+- Synced multilingual engine fixes internally for upcoming `v2.1.2`.
 
 ## 2026-12-05 — Extension `v2.1.0` Live on Chrome Web Store
 - Full-screen Mind Map Studio (4 themes, Balanced/Right layouts, PNG, SVG, XMind `.mm`, OPML, Obsidian `.canvas`, interactive HTML).
